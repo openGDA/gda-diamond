@@ -89,8 +89,8 @@ public class BeforeAfterScannables extends ScannableMotionUnitsBase {
 				throwExceptionIfAny(collect);
 			}
 			if (!jythonCommandsBefore.isEmpty()) {
-				final ICommandRunner commandRunner = InterfaceProvider.getCommandRunner();
-				jythonCommandsBefore.stream().forEach(e->commandRunner.runCommand(e));
+				var commandRunner = InterfaceProvider.getCommandRunner();
+				jythonCommandsBefore.forEach(commandRunner::runCommand);
 			}
 			// in case beforeAfter.waitWhileBusy returns before finished moving
 			Thread.sleep(delayBeforeMovingDelegate);
@@ -106,7 +106,7 @@ public class BeforeAfterScannables extends ScannableMotionUnitsBase {
 			}
 			if (!jythonCommandsAfter.isEmpty()) {
 				final ICommandRunner commandRunner = InterfaceProvider.getCommandRunner();
-				jythonCommandsAfter.stream().forEach(e->commandRunner.runCommand(e));
+				jythonCommandsAfter.forEach(commandRunner::runCommand);
 			}
 		} catch (InterruptedException e) {
 			// Restore the interrupted status

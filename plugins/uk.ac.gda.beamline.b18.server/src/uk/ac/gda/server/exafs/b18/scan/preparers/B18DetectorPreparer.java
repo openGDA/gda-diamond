@@ -160,7 +160,7 @@ public class B18DetectorPreparer extends DetectorPreparerDelegate implements Qex
 		detectorPreparerFunctions.setDataDirectory(experimentFullPath.replace("/xml/", "/"));
 
 		Map<String, Double> map = getStringSubstitutions(scanBean);
-		detectorConfigs.stream().forEach(config -> replaceStrings(config, map));
+		detectorConfigs.forEach(config -> replaceStrings(config, map));
 
 		detectorPreparerFunctions.configure(detectorConfigs);
 	}

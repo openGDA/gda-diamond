@@ -84,7 +84,7 @@ public class AlignmentStageScannable extends ScannableBase implements EnumPositi
 				if (defaultLocations.isEmpty()) {
 					setDefaultLocations(createDefaultLocations());
 				}
-				defaultLocations.stream().forEach(this::setLocation);
+				defaultLocations.forEach(this::setLocation);
 
 			}
 		} catch (IOException e) {

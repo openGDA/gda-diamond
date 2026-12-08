@@ -388,7 +388,7 @@ public class XesScan extends XasScanBase implements XasScan {
 		argList.add(createPositionProvider(xasScanParams));
 
 		// Scannables at fixed position for the scan
-		fixedScannablePositions.entrySet().stream().forEach(entry -> {
+		fixedScannablePositions.entrySet().forEach(entry -> {
 			argList.add(entry.getKey());
 			argList.add(entry.getValue());
 		});

@@ -263,7 +263,7 @@ public class BeamlineReadinessDisplay extends FourStateDisplay {
 		intensity.deleteIObserver(intensityHandler);
 		energy.deleteIObserver(handler);
 		ringCurrent.deleteIObserver(handler);
-		shutters.stream().forEach(s -> s.deleteIObserver(handler));
+		shutters.forEach(s -> s.deleteIObserver(handler));
 	}
 
 }

@@ -92,6 +92,6 @@ public class ShuttersStateListener implements StateReporter {
 
 	@Override
 	public void dispose() {
-		shutters.stream().forEach(shutter -> shutter.deleteIObserver(handler));
+		shutters.forEach(shutter -> shutter.deleteIObserver(handler));
 	}
 }
