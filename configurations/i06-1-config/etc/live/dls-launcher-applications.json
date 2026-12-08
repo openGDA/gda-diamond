@@ -83,7 +83,7 @@
             {
                 "type": "button",
                 "text": "MMG DataViewer",
-                "args": "-c 'module load mmg && python -m mmg_toolbox gui'",
+                "args": "-c 'module load mmg && python -m mmg_qt_dataviewer'",
                 "command": "/usr/bin/env bash", 
                 "icon": "/dls_sw/i16/software/python/Py16/Logo.png"
             },
